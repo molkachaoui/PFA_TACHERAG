@@ -1,0 +1,306 @@
+{
+  "last_updated": "2026-02-18T13:36:34.253351",
+  "total_edges": 10,
+  "edges": [
+    {
+      "edge_id": "E7",
+      "location": "Smart_City_7",
+      "specs": {
+        "cpu_cores": 5,
+        "ram_gb": 10,
+        "bandwidth_mbps": 250
+      },
+      "current_load": {
+        "cpu_pct": 2.2,
+        "ram_pct": 30.5,
+        "bandwidth_pct": 20.4,
+        "status": "active"
+      },
+      "performance": {
+        "total_tasks": 0,
+        "success_rate": 0.0,
+        "avg_completion_time": 0.0,
+        "completed": 0,
+        "failed": 0
+      },
+      "expertise": {},
+      "recent_tasks": []
+    },
+    {
+      "edge_id": "E5",
+      "location": "HPC_Center_Sfax",
+      "specs": {
+        "cpu_cores": 20,
+        "ram_gb": 40,
+        "bandwidth_mbps": 1200
+      },
+      "current_load": {
+        "cpu_pct": 18.0,
+        "ram_pct": 19.9,
+        "bandwidth_pct": 7.12,
+        "status": "active"
+      },
+      "performance": {
+        "total_tasks": 1,
+        "success_rate": 100.0,
+        "avg_completion_time": 1.84,
+        "completed": 1,
+        "failed": 0
+      },
+      "expertise": {
+        "ml_inference": {
+          "total_tasks": 1,
+          "success_rate": 100.0,
+          "avg_completion_time": 1.84,
+          "description": "Machine learning model inference, predictions"
+        }
+      },
+      "recent_tasks": [
+        {
+          "task_id": "T3",
+          "category": "ml_inference",
+          "title": "ML inference on images - Run pre-trained deep learning models for object detection and classification",
+          "success": true,
+          "time_sec": 1.84
+        }
+      ]
+    },
+    {
+      "edge_id": "E6",
+      "location": "Maritime_Vessel_6",
+      "specs": {
+        "cpu_cores": 10,
+        "ram_gb": 20,
+        "bandwidth_mbps": 400
+      },
+      "current_load": {
+        "cpu_pct": 16.5,
+        "ram_pct": 8.75,
+        "bandwidth_pct": 19.01,
+        "status": "active"
+      },
+      "performance": {
+        "total_tasks": 1,
+        "success_rate": 100.0,
+        "avg_completion_time": 1.14,
+        "completed": 1,
+        "failed": 0
+      },
+      "expertise": {
+        "image_processing": {
+          "total_tasks": 1,
+          "success_rate": 100.0,
+          "avg_completion_time": 1.14,
+          "description": "Image filtering, enhancement, format conversion"
+        }
+      },
+      "recent_tasks": [
+        {
+          "task_id": "T0",
+          "category": "image_processing",
+          "title": "Image filtering - Apply filters, enhancement, and format conversion on image datasets",
+          "success": true,
+          "time_sec": 1.14
+        }
+      ]
+    },
+    {
+      "edge_id": "E8",
+      "location": "Manufacturing_Plant_8",
+      "specs": {
+        "cpu_cores": 16,
+        "ram_gb": 32,
+        "bandwidth_mbps": 600
+      },
+      "current_load": {
+        "cpu_pct": 15.25,
+        "ram_pct": 13.09,
+        "bandwidth_pct": 18.08,
+        "status": "active"
+      },
+      "performance": {
+        "total_tasks": 1,
+        "success_rate": 100.0,
+        "avg_completion_time": 2.68,
+        "completed": 1,
+        "failed": 0
+      },
+      "expertise": {
+        "video_transcoding": {
+          "total_tasks": 1,
+          "success_rate": 100.0,
+          "avg_completion_time": 2.68,
+          "description": "Unknown task type"
+        }
+      },
+      "recent_tasks": [
+        {
+          "task_id": "T1",
+          "category": "video_transcoding",
+          "title": "Video transcoding - Encode/decode and transcode video streams to different formats and bitrates",
+          "success": true,
+          "time_sec": 2.68
+        }
+      ]
+    },
+    {
+      "edge_id": "E3",
+      "location": "IoT_Gateway_3",
+      "specs": {
+        "cpu_cores": 4,
+        "ram_gb": 8,
+        "bandwidth_mbps": 200
+      },
+      "current_load": {
+        "cpu_pct": 50.75,
+        "ram_pct": 31.75,
+        "bandwidth_pct": 12.61,
+        "status": "active"
+      },
+      "performance": {
+        "total_tasks": 0,
+        "success_rate": 0.0,
+        "avg_completion_time": 0.0,
+        "completed": 0,
+        "failed": 0
+      },
+      "expertise": {},
+      "recent_tasks": []
+    },
+    {
+      "edge_id": "E1",
+      "location": "Remote_Server_1",
+      "specs": {
+        "cpu_cores": 8,
+        "ram_gb": 16,
+        "bandwidth_mbps": 500
+      },
+      "current_load": {
+        "cpu_pct": 29.5,
+        "ram_pct": 21.38,
+        "bandwidth_pct": 28.69,
+        "status": "active"
+      },
+      "performance": {
+        "total_tasks": 1,
+        "success_rate": 100.0,
+        "avg_completion_time": 1.64,
+        "completed": 1,
+        "failed": 0
+      },
+      "expertise": {
+        "iot_aggregation": {
+          "total_tasks": 1,
+          "success_rate": 100.0,
+          "avg_completion_time": 1.64,
+          "description": "Unknown task type"
+        }
+      },
+      "recent_tasks": [
+        {
+          "task_id": "T4",
+          "category": "iot_aggregation",
+          "title": "IoT sensor aggregation - Process and filter telemetry data from multiple IoT sensors in real-time",
+          "success": true,
+          "time_sec": 1.64
+        }
+      ]
+    },
+    {
+      "edge_id": "E4",
+      "location": "Industrial_Site_4",
+      "specs": {
+        "cpu_cores": 6,
+        "ram_gb": 12,
+        "bandwidth_mbps": 300
+      },
+      "current_load": {
+        "cpu_pct": 67.83,
+        "ram_pct": 3.67,
+        "bandwidth_pct": 5.98,
+        "status": "active"
+      },
+      "performance": {
+        "total_tasks": 0,
+        "success_rate": 0.0,
+        "avg_completion_time": 0.0,
+        "completed": 0,
+        "failed": 0
+      },
+      "expertise": {},
+      "recent_tasks": []
+    },
+    {
+      "edge_id": "E10",
+      "location": "Research_Lab_10",
+      "specs": {
+        "cpu_cores": 24,
+        "ram_gb": 48,
+        "bandwidth_mbps": 1500
+      },
+      "current_load": {
+        "cpu_pct": 9.67,
+        "ram_pct": 9.27,
+        "bandwidth_pct": 2.82,
+        "status": "active"
+      },
+      "performance": {
+        "total_tasks": 0,
+        "success_rate": 0.0,
+        "avg_completion_time": 0.0,
+        "completed": 0,
+        "failed": 0
+      },
+      "expertise": {},
+      "recent_tasks": []
+    },
+    {
+      "edge_id": "E2",
+      "location": "Cloud_Center_2",
+      "specs": {
+        "cpu_cores": 12,
+        "ram_gb": 24,
+        "bandwidth_mbps": 800
+      },
+      "current_load": {
+        "cpu_pct": 5.17,
+        "ram_pct": 22.67,
+        "bandwidth_pct": 5.0,
+        "status": "active"
+      },
+      "performance": {
+        "total_tasks": 0,
+        "success_rate": 0.0,
+        "avg_completion_time": 0.0,
+        "completed": 0,
+        "failed": 0
+      },
+      "expertise": {},
+      "recent_tasks": []
+    },
+    {
+      "edge_id": "E9",
+      "location": "Edge_Node_LesGrotta",
+      "specs": {
+        "cpu_cores": 9,
+        "ram_gb": 18,
+        "bandwidth_mbps": 550
+      },
+      "current_load": {
+        "cpu_pct": 20.11,
+        "ram_pct": 3.94,
+        "bandwidth_pct": 3.47,
+        "status": "active"
+      },
+      "performance": {
+        "total_tasks": 0,
+        "success_rate": 0.0,
+        "avg_completion_time": 0.0,
+        "completed": 0,
+        "failed": 0
+      },
+      "expertise": {},
+      "recent_tasks": []
+    }
+  ]
+}

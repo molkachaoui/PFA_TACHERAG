@@ -1,0 +1,23 @@
+# PFA TACHE 1 - Edge Computing System with MQTT + RAG v3.0
+# Requirements for complete system with LLM + Semantic Retrieval
+
+# ========== MQTT & NETWORKING ==========
+paho-mqtt>=1.6.1
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# ========== RAG v3.0: SEMANTIC RETRIEVAL ==========
+# Embeddings - sentence-transformers for semantic search
+sentence-transformers>=2.2.0
+
+# Vector search - FAISS for fast similarity search
+faiss-cpu>=1.7.4  # ← REQUIRED for VectorStore.hybrid_search()
+
+# Scientific computing
+numpy>=1.21.0
+scikit-learn>=1.0.0  # For cosine_similarity
+
+# ========== OPTIONAL PERFORMANCE ==========
+# For GPU acceleration of embeddings:
+# torch>=2.0.0  # Uncomment if CUDA available
+# faiss-gpu  # Uncomment for GPU FAISS
