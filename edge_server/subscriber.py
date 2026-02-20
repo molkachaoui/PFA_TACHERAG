@@ -180,7 +180,7 @@ class EdgeSubscriber:
                 edges_data["edges"].append(edge_record)
 
             os.makedirs(os.path.dirname(self.edges_json_path), exist_ok=True)
-            with open(self.edges_json_path, 'w') as f:
+            with open(self.edges_json_path, 'w', encoding='utf-8') as f:
                 json.dump(edges_data, f, indent=2)
 
         except Exception as e:

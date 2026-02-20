@@ -270,7 +270,7 @@ class VectorStore:
         print(f"✓ Loaded FAISS index from {index_path}")
         
         # Load metadata
-        with open(metadata_path, 'r', encoding='utf-8') as f:
+        with open(metadata_path, 'r', encoding='utf-8-sig') as f:
             data = json.load(f)
         
         self.vector_count = data.get('vector_count', 0)

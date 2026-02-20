@@ -1,4 +1,4 @@
-{
+﻿{
   "services": [
     {"id": "s1", "name": "Voice_Converter", "resources": {"CPU": 1, "MEM": 2, "DISK": 1, "BW": 60}},
     {"id": "s2", "name": "Protocol_Converter", "resources": {"CPU": 2, "MEM": 4, "DISK": 1, "BW": 80}},

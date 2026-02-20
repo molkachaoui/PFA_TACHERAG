@@ -22,7 +22,8 @@ class GroqLLMClient:
     """
 
     def __init__(self, api_key: str = None, retriever=None):
-        self.api_key = api_key or ""
+        import os
+        API_KEY = os.getenv("GROQ_API_KEY")
         self.base_url = "https://api.groq.com/openai/v1"
         self.model = "llama-3.1-8b-instant"
         self.retriever = retriever
@@ -504,7 +505,7 @@ Available edges: {[f['edge_id'] for f in edge_facts]}
                 os.path.dirname(os.path.dirname(__file__)),
                 'data', 'edges_collected_data.json'
             )
-            with open(path, 'r') as f:
+            with open(path, 'r', encoding='utf-8-sig') as f:
                 return json.load(f)
         except Exception as e:
             print(f"  ⚠️ Cannot load history: {e}")

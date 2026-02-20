@@ -54,7 +54,7 @@ class DemoEdgeSystem:
     def _load_edges_data(self):
         """Load edges geographic data from JSON file for prefiltering."""
         try:
-            with open("data/edges_data.json", "r") as f:
+            with open("data/edges_data.json", "r", encoding='utf-8-sig') as f:
                 data = json.load(f)
                 # Extract the edges list
                 self.all_edges_data = data.get("edges", [])
@@ -148,7 +148,7 @@ class DemoEdgeSystem:
 
     # ---------------- PICK TASK ----------------
     def pick_random_task(self, tasks_json_path="data/tasks_data.json"):
-        with open(tasks_json_path, "r") as f:
+        with open(tasks_json_path, "r", encoding='utf-8-sig') as f:
             data = json.load(f)
         tasks_list = data["tasks"]
         task = random.choice(tasks_list)

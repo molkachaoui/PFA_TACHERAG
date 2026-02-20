@@ -71,7 +71,7 @@ class TaskManager:
                 self.all_edges_data = []
                 return
             
-            with open(edges_data_path, 'r') as f:
+            with open(edges_data_path, 'r', encoding='utf-8-sig') as f:
                 data = json.load(f)
                 # Extract from "edges" list
                 self.all_edges_data = data.get('edges', [])

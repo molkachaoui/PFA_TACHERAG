@@ -51,7 +51,7 @@ class EdgeHistoryIndexer:
         if not os.path.exists(data_path):
             raise FileNotFoundError(f"Edge data file not found: {data_path}")
         
-        with open(data_path, 'r', encoding='utf-8') as f:
+        with open(data_path, 'r', encoding='utf-8-sig') as f:
             data = json.load(f)
         
         self.edge_data = data.get('edges', [])
@@ -78,74 +78,39 @@ class EdgeHistoryIndexer:
         
         Returns:
             List of (text, metadata) tuples with single historical chunk
-            Example:
-                [
-                    ("E5 at HPC_Center has expertise in... and has completed...", 
-                     {"edge_id": "E5", "chunk_type": "historical", ...}),
-                ]
         """
         edge_id = edge.get('edge_id', 'Unknown')
-        location = edge.get('location', 'Unknown')
-        performance = edge.get('performance', {})
         expertise = edge.get('expertise', {})
-        
+        recent_tasks = edge.get('recent_tasks', [])
         chunks = []
-        
-        # COMBINED CHUNK: Historical Edge Data (Expertise + Performance)
-        # This is what gets matched against task descriptions
-        
-        # Build expertise part
-        expertise_parts = []
-        if expertise:
-            expertise_parts.append(f"{edge_id} specializes in: ")
-            expertise_tasks = []
-            
-            for task, score_data in expertise.items():
-                # Handle both formats:
-                # 1. Direct float: "video_processing": 0.92
-                # 2. Dict with success_rate: "video_processing": {"success_rate": 0.92, ...}
-                if isinstance(score_data, dict):
-                    score = score_data.get('success_rate', 0.0)
-                else:
-                    score = score_data
+
+        if recent_tasks:
+            for task in recent_tasks:
+                task_title = task.get('title', '')
+                category = task.get('category', '')
                 
-                expertise_tasks.append(f"{task} ({float(score):.0f}% success)")
-            
-            expertise_parts.append(", ".join(expertise_tasks))
+                # Only the task description — pure semantic match
+                text = f"{task_title}"
+                
+                chunks.append((
+                    text,
+                    {
+                        "edge_id": edge_id,
+                        "chunk_type": "historical",
+                        "matched_category": category,
+                    }
+                ))
         else:
-            expertise_parts.append(f"{edge_id} is a general-purpose edge node with basic capabilities")
-        
-        # Build performance part
-        performance_parts = []
-        total_tasks = performance.get('total_tasks', 0)
-        success_rate = performance.get('success_rate', 0.0)
-        avg_time = performance.get('avg_completion_time', 0.0)
-        completed = performance.get('completed', 0)
-        failed = performance.get('failed', 0)
-        
-        performance_parts.append(
-            f"{edge_id} has completed {completed} tasks with {success_rate:.1f}% success rate, "
-            f"average completion time {avg_time:.1f}s, and {failed} failures"
-        )
-        
-        # Combine expertise and performance into single historical chunk
-        historical_text = ". ".join(expertise_parts) + ". " + performance_parts[0]
-        
-        chunks.append((
-            historical_text,
-            {
-                "edge_id": edge_id,
-                "chunk_type": "historical",
-                "location": location,
-                "expertise_count": len(expertise),
-                "success_rate": success_rate,
-                "avg_completion_time": avg_time,
-                "total_tasks": total_tasks,
-                "completed_tasks": completed,
-                "failed_tasks": failed
-            }
-        ))
-        
+            # Edge has no history — embed a neutral placeholder
+            chunks.append((
+                "no prior task experience",
+                {
+                    "edge_id": edge_id,
+                    "chunk_type": "historical",
+                    "matched_category": None,
+                }
+            ))
+
         return chunks
     
     def generate_embeddings(self, chunks: List[Tuple[str, Dict]]) -> Tuple[np.ndarray, List[Dict]]:

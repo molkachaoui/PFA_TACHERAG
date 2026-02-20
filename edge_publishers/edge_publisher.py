@@ -33,7 +33,7 @@ class EdgePublisher:
         """Charger les ressources depuis edges_data.json ou initialiser"""
         try:
             data_path = os.path.join(os.path.dirname(os.path.dirname(__file__)), 'data', 'edges_data.json')
-            with open(data_path, 'r') as f:
+            with open(data_path, 'r', encoding='utf-8-sig') as f:
                 data = json.load(f)
                 
             # Chercher l'edge correspondant
@@ -208,7 +208,7 @@ class EdgePublisher:
             data_path = os.path.join(os.path.dirname(os.path.dirname(__file__)), 'data', 'edges_collected_data.json')
             
             # Load current data
-            with open(data_path, 'r') as f:
+            with open(data_path, 'r', encoding='utf-8') as f:
                 data = json.load(f)
             
             # Find and update this edge's resource section ONLY
@@ -228,7 +228,7 @@ class EdgePublisher:
             data['last_updated'] = datetime.now().isoformat()
             
             # Write back - only resources updated, historical data preserved
-            with open(data_path, 'w') as f:
+            with open(data_path, 'w', encoding='utf-8') as f:
                 json.dump(data, f, indent=2)
         
         except Exception as e:

@@ -105,7 +105,7 @@ class TaskGenerator:
                 base_path = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
                 filepath = os.path.join(base_path, filepath)
 
-            with open(filepath, "r", encoding="utf-8") as f:
+            with open(filepath, "r", encoding="utf-8-sig") as f:
                 data = json.load(f)
                 # Read from "tasks" list in new format
                 tasks_list = data.get("tasks", [])

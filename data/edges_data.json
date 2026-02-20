@@ -1,16 +1,206 @@
 {
   "last_updated": "2026-02-14T10:55:48.950155",
   "edges": [
-    {"edge_id": "E1", "location": "Remote_Server_1", "region": "north", "zone": "A", "latitude": 36.806, "longitude": 10.196, "status": "active", "cpu_total": 8, "ram_total": 16, "bandwidth_total": 500, "cpu_available": 8, "ram_available": 16, "bandwidth_available": 500, "current_load": {"cpu_pct": 0.88, "ram_pct": 10.56, "bandwidth_pct": 0.51}},
-    {"edge_id": "E2", "location": "Cloud_Center_2", "region": "north", "zone": "A", "latitude": 36.810, "longitude": 10.200, "status": "active", "cpu_total": 12, "ram_total": 24, "bandwidth_total": 800, "cpu_available": 12, "ram_available": 24, "bandwidth_available": 800, "current_load": {"cpu_pct": 1.42, "ram_pct": 0.62, "bandwidth_pct": 0.13}},
-    {"edge_id": "E3", "location": "IoT_Gateway_3", "region": "north", "zone": "A", "latitude": 36.808, "longitude": 10.198, "status": "active", "cpu_total": 4, "ram_total": 8, "bandwidth_total": 200, "cpu_available": 4, "ram_available": 8, "bandwidth_available": 200, "current_load": {"cpu_pct": 3.63, "ram_pct": 2.84, "bandwidth_pct": 0.52}},
-    {"edge_id": "E4", "location": "Industrial_Site_4", "region": "north", "zone": "A", "latitude": 36.805, "longitude": 10.194, "status": "active", "cpu_total": 6, "ram_total": 12, "bandwidth_total": 300, "cpu_available": 6, "ram_available": 12, "bandwidth_available": 300, "current_load": {"cpu_pct": 5.0, "ram_pct": 5.75, "bandwidth_pct": 3.12}},
-    {"edge_id": "E5", "location": "HPC_Center_Sfax", "region": "north", "zone": "A", "latitude": 36.812, "longitude": 10.202, "status": "active", "cpu_total": 20, "ram_total": 40, "bandwidth_total": 1200, "cpu_available": 20, "ram_available": 40, "bandwidth_available": 1200, "current_load": {"cpu_pct": 0.3, "ram_pct": 1.08, "bandwidth_pct": 0.03}},
-    {"edge_id": "E6", "location": "Maritime_Vessel_6", "region": "north", "zone": "A", "latitude": 36.807, "longitude": 10.197, "status": "active", "cpu_total": 10, "ram_total": 20, "bandwidth_total": 400, "cpu_available": 10, "ram_available": 20, "bandwidth_available": 400, "current_load": {"cpu_pct": 2.1, "ram_pct": 0.65, "bandwidth_pct": 0.51}},
-    {"edge_id": "E7", "location": "Smart_City_7", "region": "north", "zone": "A", "latitude": 36.804, "longitude": 10.192, "status": "active", "cpu_total": 5, "ram_total": 10, "bandwidth_total": 250, "cpu_available": 5, "ram_available": 10, "bandwidth_available": 250, "current_load": {"cpu_pct": 7.25, "ram_pct": 6.75, "bandwidth_pct": 2.97}},
-    {"edge_id": "E8", "location": "Manufacturing_Plant_8", "region": "north", "zone": "A", "latitude": 36.809, "longitude": 10.199, "status": "active", "cpu_total": 16, "ram_total": 32, "bandwidth_total": 600, "cpu_available": 16, "ram_available": 32, "bandwidth_available": 600, "current_load": {"cpu_pct": 0.79, "ram_pct": 2.29, "bandwidth_pct": 0.17}},
-    {"edge_id": "E9", "location": "Edge_Node_LesGrotta", "region": "north", "zone": "A", "latitude": 36.811, "longitude": 10.201, "status": "active", "cpu_total": 9, "ram_total": 18, "bandwidth_total": 550, "cpu_available": 9, "ram_available": 18, "bandwidth_available": 550, "current_load": {"cpu_pct": 2.44, "ram_pct": 2.39, "bandwidth_pct": 0.94}},
-    {"edge_id": "E10", "location": "Research_Lab_10", "region": "north", "zone": "A", "latitude": 36.806, "longitude": 10.195, "status": "active", "cpu_total": 24, "ram_total": 48, "bandwidth_total": 1500, "cpu_available": 24, "ram_available": 48, "bandwidth_available": 1500, "current_load": {"cpu_pct": 0.11, "ram_pct": 0.0, "bandwidth_pct": 0.0}}
+    {
+      "edge_id": "E1",
+      "location": "Remote_Server_1",
+      "region": "north",
+      "zone": "A",
+      "latitude": 36.806,
+      "longitude": 10.196,
+      "status": "active",
+      "cpu_total": 8,
+      "ram_total": 16,
+      "bandwidth_total": 500,
+      "cpu_available": 8,
+      "ram_available": 16,
+      "bandwidth_available": 500,
+      "current_load": {
+        "cpu_pct": 0.88,
+        "ram_pct": 10.56,
+        "bandwidth_pct": 0.51
+      }
+    },
+    {
+      "edge_id": "E2",
+      "location": "Cloud_Center_2",
+      "region": "north",
+      "zone": "A",
+      "latitude": 36.81,
+      "longitude": 10.2,
+      "status": "active",
+      "cpu_total": 12,
+      "ram_total": 24,
+      "bandwidth_total": 800,
+      "cpu_available": 12,
+      "ram_available": 24,
+      "bandwidth_available": 800,
+      "current_load": {
+        "cpu_pct": 1.42,
+        "ram_pct": 0.62,
+        "bandwidth_pct": 0.13
+      }
+    },
+    {
+      "edge_id": "E3",
+      "location": "IoT_Gateway_3",
+      "region": "north",
+      "zone": "A",
+      "latitude": 36.808,
+      "longitude": 10.198,
+      "status": "active",
+      "cpu_total": 4,
+      "ram_total": 8,
+      "bandwidth_total": 200,
+      "cpu_available": 4,
+      "ram_available": 8,
+      "bandwidth_available": 200,
+      "current_load": {
+        "cpu_pct": 3.63,
+        "ram_pct": 2.84,
+        "bandwidth_pct": 0.52
+      }
+    },
+    {
+      "edge_id": "E4",
+      "location": "Industrial_Site_4",
+      "region": "north",
+      "zone": "A",
+      "latitude": 36.805,
+      "longitude": 10.194,
+      "status": "active",
+      "cpu_total": 6,
+      "ram_total": 12,
+      "bandwidth_total": 300,
+      "cpu_available": 6,
+      "ram_available": 12,
+      "bandwidth_available": 300,
+      "current_load": {
+        "cpu_pct": 5.0,
+        "ram_pct": 5.75,
+        "bandwidth_pct": 3.12
+      }
+    },
+    {
+      "edge_id": "E5",
+      "location": "HPC_Center_Sfax",
+      "region": "north",
+      "zone": "A",
+      "latitude": 36.812,
+      "longitude": 10.202,
+      "status": "active",
+      "cpu_total": 20,
+      "ram_total": 40,
+      "bandwidth_total": 1200,
+      "cpu_available": 20,
+      "ram_available": 40,
+      "bandwidth_available": 1200,
+      "current_load": {
+        "cpu_pct": 0.3,
+        "ram_pct": 1.08,
+        "bandwidth_pct": 0.03
+      }
+    },
+    {
+      "edge_id": "E6",
+      "location": "Maritime_Vessel_6",
+      "region": "north",
+      "zone": "A",
+      "latitude": 36.807,
+      "longitude": 10.197,
+      "status": "active",
+      "cpu_total": 10,
+      "ram_total": 20,
+      "bandwidth_total": 400,
+      "cpu_available": 10,
+      "ram_available": 20,
+      "bandwidth_available": 400,
+      "current_load": {
+        "cpu_pct": 2.1,
+        "ram_pct": 0.65,
+        "bandwidth_pct": 0.51
+      }
+    },
+    {
+      "edge_id": "E7",
+      "location": "Smart_City_7",
+      "region": "north",
+      "zone": "A",
+      "latitude": 36.804,
+      "longitude": 10.192,
+      "status": "active",
+      "cpu_total": 5,
+      "ram_total": 10,
+      "bandwidth_total": 250,
+      "cpu_available": 5,
+      "ram_available": 10,
+      "bandwidth_available": 250,
+      "current_load": {
+        "cpu_pct": 7.25,
+        "ram_pct": 6.75,
+        "bandwidth_pct": 2.97
+      }
+    },
+    {
+      "edge_id": "E8",
+      "location": "Manufacturing_Plant_8",
+      "region": "north",
+      "zone": "A",
+      "latitude": 36.809,
+      "longitude": 10.199,
+      "status": "active",
+      "cpu_total": 16,
+      "ram_total": 32,
+      "bandwidth_total": 600,
+      "cpu_available": 16,
+      "ram_available": 32,
+      "bandwidth_available": 600,
+      "current_load": {
+        "cpu_pct": 0.79,
+        "ram_pct": 2.29,
+        "bandwidth_pct": 0.17
+      }
+    },
+    {
+      "edge_id": "E9",
+      "location": "Edge_Node_LesGrotta",
+      "region": "north",
+      "zone": "A",
+      "latitude": 36.811,
+      "longitude": 10.201,
+      "status": "active",
+      "cpu_total": 9,
+      "ram_total": 18,
+      "bandwidth_total": 550,
+      "cpu_available": 9,
+      "ram_available": 18,
+      "bandwidth_available": 550,
+      "current_load": {
+        "cpu_pct": 2.44,
+        "ram_pct": 2.39,
+        "bandwidth_pct": 0.94
+      }
+    },
+    {
+      "edge_id": "E10",
+      "location": "Research_Lab_10",
+      "region": "north",
+      "zone": "A",
+      "latitude": 36.806,
+      "longitude": 10.195,
+      "status": "active",
+      "cpu_total": 24,
+      "ram_total": 48,
+      "bandwidth_total": 1500,
+      "cpu_available": 24,
+      "ram_available": 48,
+      "bandwidth_available": 1500,
+      "current_load": {
+        "cpu_pct": 0.11,
+        "ram_pct": 0.0,
+        "bandwidth_pct": 0.0
+      }
+    }
   ],
   "metadata": {
     "total_edges": 10,
